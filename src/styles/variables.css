@@ -1,0 +1,77 @@
+:root {
+  /* Common variables */
+  --font-sans: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-gold: 0 4px 20px 0 rgba(212, 175, 55, 0.15);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Gold & Silver Metallic Brand Gradients */
+  --gold-primary: #D4AF37;
+  --gold-hover: #E5C158;
+  --gold-gradient: linear-gradient(135deg, #FFE07D 0%, #D4AF37 50%, #AA820A 100%);
+  --silver-primary: #C0C0C0;
+  --silver-gradient: linear-gradient(135deg, #FFFFFF 0%, #C0C0C0 55%, #8A8A8A 100%);
+  --gold-glow: drop-shadow(0 0 8px rgba(212, 175, 55, 0.6));
+}
+
+/* Dark Mode (Default) */
+html.dark {
+  --bg-main: #07080a;
+  --bg-main-rgb: 7, 8, 10;
+  --bg-surface: #0f1115;
+  --bg-surface-secondary: #171b22;
+  --bg-card: #12151c;
+  --bg-card-hover: #191e28;
+  --border-color: #1e2430;
+  --border-hover: #2d3648;
+  
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --text-inverse: #07080a;
+  
+  --glass-bg: rgba(15, 17, 21, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  --status-available: #1e293b;
+  --status-selected: #D4AF37;
+  --status-occupied: #334155;
+  --status-text-selected: #07080a;
+}
+
+/* Light Mode */
+html.light {
+  --bg-main: #f8fafc;
+  --bg-main-rgb: 248, 250, 252;
+  --bg-surface: #ffffff;
+  --bg-surface-secondary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --border-color: #e2e8f0;
+  --border-hover: #cbd5e1;
+  
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+  
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --glass-shadow: 0 8px 32px 0 rgba(148, 163, 184, 0.15);
+
+  --status-available: #e2e8f0;
+  --status-selected: #D4AF37;
+  --status-occupied: #cbd5e1;
+  --status-text-selected: #ffffff;
+}
